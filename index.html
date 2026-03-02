@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>videos for you</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 430px;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    h1 {
+      font-size: 24px;
+      margin-bottom: 16px;
+    }
+
+    .video-box {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .play-button {
+      width: 0;
+      height: 0;
+      border-left: 40px solid white;
+      border-top: 25px solid transparent;
+      border-bottom: 25px solid transparent;
+      margin-left: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>videos for you</h1>
+
+    <div class="video-box" onclick="goTikTok()">
+      <div class="play-button"></div>
+    </div>
+  </div>
+
+  <script>
+    function goTikTok() {
+      window.location.href = "https://lite.tiktok.com/t/ZS9eEYgKyCNYr-0Kiuv/";
+    }
+  </script>
+</body>
+</html>
